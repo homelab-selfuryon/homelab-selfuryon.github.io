@@ -1,0 +1,32 @@
+title: homelab-selfuryon
+description: A small company's Kubernetes platform, built in public with CUE and secure defaults.
+url: https://homelab-selfuryon.github.io
+baseurl: ""
+lang: en
+permalink: /posts/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+# Plugins from the GitHub Pages allowlist only (actions/jekyll-build-pages runs in safe mode).
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - LICENSE
+  - devenv.nix
+  - devenv.yaml
+  - devenv.lock
+  - .envrc
+  - .github
