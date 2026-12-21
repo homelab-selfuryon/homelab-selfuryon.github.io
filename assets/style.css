@@ -16,7 +16,7 @@ body {
   margin: 0; background: var(--bg); color: var(--fg);
   font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-main, header.site, footer.site { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+main, header.site, footer.site { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
 header.site { display: flex; justify-content: space-between; align-items: baseline; padding-top: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
 header.site nav a { margin-left: 1rem; }
 .brand { font-weight: 700; color: var(--fg); text-decoration: none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
