@@ -1,0 +1,16 @@
+---
+layout: default
+title: Articles
+---
+<section class="intro">
+  <p>{{ site.description }} One platform team, product teams that ship Rust apps, no internal developer portal and no Helm charts of their own. Everything is public: <a href="https://github.com/homelab-selfuryon">the repositories</a>, the decisions and the reasons behind them.</p>
+</section>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <span class="meta">{{ post.date | date: "%-d %B %Y" }}</span>
+    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

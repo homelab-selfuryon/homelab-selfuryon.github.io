@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav><a href="https://github.com/homelab-selfuryon">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site">
+    <p>Code and text: <a href="https://github.com/homelab-selfuryon">github.com/homelab-selfuryon</a>, Apache-2.0.</p>
+  </footer>
+</body>
+</html>
